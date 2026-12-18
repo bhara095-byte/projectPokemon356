@@ -1,0 +1,25 @@
+{
+  "generation": 6,
+  "level": 100,
+  "status": "draft",
+  "pokemon": [
+    {"id":"metagross","types":["steel","psychic"],"moves":["meteor-mash","zen-headbutt","earthquake","ice-punch"],"items":["metagrossite","life-orb"]},
+    {"id":"pikachu","types":["electric"],"moves":["thunderbolt","volt-switch","grass-knot","knock-off"],"items":["light-ball"]},
+    {"id":"rayquaza","types":["dragon","flying"],"moves":["dragon-claw","extreme-speed","earthquake","stone-edge"],"items":["life-orb"]},
+    {"id":"charizard","types":["fire","flying"],"moves":["flare-blitz","dragon-claw","earthquake","brick-break"],"items":["charizardite-x","life-orb"]},
+    {"id":"gyarados","types":["water","flying"],"moves":["waterfall","crunch","ice-fang","earthquake"],"items":["gyaradosite","leftovers"]},
+    {"id":"lucario","types":["fighting","steel"],"moves":["close-combat","bullet-punch","extreme-speed","ice-punch"],"items":["lucarionite","life-orb"]},
+    {"id":"scizor","types":["bug","steel"],"moves":["bullet-punch","u-turn","knock-off","superpower"],"items":["scizorite","leftovers"]},
+    {"id":"garchomp","types":["dragon","ground"],"moves":["earthquake","dragon-claw","stone-edge","fire-fang"],"items":["garchompite","life-orb"]},
+    {"id":"gengar","types":["ghost","poison"],"moves":["shadow-ball","sludge-wave","focus-blast","thunderbolt"],"items":["gengarite","black-sludge"]},
+    {"id":"greninja","types":["water","dark"],"moves":["hydro-pump","dark-pulse","ice-beam","u-turn"],"items":["life-orb"]},
+    {"id":"dragonite","types":["dragon","flying"],"moves":["dragon-claw","extreme-speed","earthquake","fire-punch"],"items":["lum-berry"]},
+    {"id":"azumarill","types":["water","fairy"],"moves":["play-rough","waterfall","aqua-jet","knock-off"],"items":["sitrus-berry"]},
+    {"id":"rotom-wash","types":["electric","water"],"moves":["hydro-pump","volt-switch","thunderbolt","shadow-ball"],"items":["leftovers"]},
+    {"id":"ferrothorn","types":["grass","steel"],"moves":["power-whip","gyro-ball","knock-off","thunder-wave"],"items":["leftovers"]},
+    {"id":"excadrill","types":["ground","steel"],"moves":["earthquake","iron-head","rock-slide","x-scissor"],"items":["life-orb"]},
+    {"id":"weavile","types":["dark","ice"],"moves":["knock-off","icicle-crash","ice-shard","low-kick"],"items":["life-orb"]},
+    {"id":"snorlax","types":["normal"],"moves":["body-slam","earthquake","crunch","fire-punch"],"items":["leftovers"]},
+    {"id":"rhyperior","types":["rock","ground"],"moves":["earthquake","rock-slide","megahorn","ice-punch"],"items":["leftovers"]}
+  ]
+}

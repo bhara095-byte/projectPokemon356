@@ -1,0 +1,9 @@
+.venv/
+work/
+third_party/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.so
+*.log
+.env

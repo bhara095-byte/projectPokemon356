@@ -1,0 +1,21 @@
+{
+  "teams": [
+    [["metagross","pikachu","rayquaza"],["charizard","gyarados","lucario"]],
+    [["garchomp","scizor","azumarill"],["dragonite","gengar","greninja"]],
+    [["lucario","azumarill","dragonite"],["scizor","pikachu","garchomp"]]
+  ],
+  "species": {
+    "metagross":[80,135,130,95,90,70,"clearbody",10,15,10,15],
+    "pikachu":[35,55,40,50,50,90,"static",15,20,20,20],
+    "rayquaza":[105,150,90,150,90,95,"airlock",15,5,10,5],
+    "charizard":[78,84,78,109,85,100,"blaze",15,15,10,15],
+    "gyarados":[95,125,79,60,100,81,"moxie",15,15,15,10],
+    "lucario":[70,110,70,115,70,90,"innerfocus",5,30,5,15],
+    "garchomp":[108,130,95,80,85,102,"roughskin",10,15,5,15],
+    "scizor":[70,130,100,55,80,65,"technician",30,20,20,5],
+    "azumarill":[100,50,80,60,80,50,"hugepower",10,15,20,20],
+    "dragonite":[91,134,95,100,100,80,"multiscale",15,5,10,15],
+    "gengar":[60,65,60,130,75,110,"levitate",15,10,5,15],
+    "greninja":[72,95,67,103,71,122,"torrent",5,15,10,20]
+  }
+}
